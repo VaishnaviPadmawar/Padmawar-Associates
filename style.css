@@ -554,22 +554,17 @@ h1 em, .section-title em {
 
 .project-grid {
   display: grid;
-  grid-template-columns: 1.18fr 1fr;
-  grid-template-rows: repeat(2, minmax(215px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
 }
 
 .project-card {
   position: relative;
-  min-height: 230px;
+  min-height: 0;
+  aspect-ratio: 1.25;
   margin: 0;
   overflow: hidden;
   background: #173d71;
-}
-
-.project-card-tall {
-  grid-row: span 2;
-  min-height: 464px;
 }
 
 .project-card img {
@@ -1636,7 +1631,7 @@ h1 em, .section-title em {
     gap: 12px;
   }
 
-  .project-card, .project-card-tall {
+  .project-card {
     min-height: 0;
     aspect-ratio: 1.25;
     grid-row: auto;
