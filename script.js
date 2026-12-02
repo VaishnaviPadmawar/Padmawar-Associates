@@ -5,7 +5,7 @@ const contactForm = document.getElementById('contactForm');
 const formStatus = document.getElementById('formStatus');
 const currentYear = document.getElementById('currentYear');
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-const heroVideo = document.querySelector('.hero-video');
+const heroSlides = Array.from(document.querySelectorAll('.hero-slide'));
 const isGitHubPages = window.location.hostname === 'vaishnavipadmawar.github.io';
 
 if (isGitHubPages) {
@@ -19,19 +19,13 @@ if (isGitHubPages) {
   );
 }
 
-if (heroVideo) {
-  const slowHeroVideo = () => {
-    heroVideo.playbackRate = 0.45;
-    if (prefersReducedMotion.matches) {
-      heroVideo.pause();
-    }
-  };
-
-  if (heroVideo.readyState >= 1) {
-    slowHeroVideo();
-  } else {
-    heroVideo.addEventListener('loadedmetadata', slowHeroVideo, { once: true });
-  }
+if (heroSlides.length > 1 && !prefersReducedMotion.matches) {
+  let activeHeroSlide = 0;
+  window.setInterval(() => {
+    heroSlides[activeHeroSlide].classList.remove('is-active');
+    activeHeroSlide = (activeHeroSlide + 1) % heroSlides.length;
+    heroSlides[activeHeroSlide].classList.add('is-active');
+  }, 8000);
 }
 
 const updateHeader = () => {
