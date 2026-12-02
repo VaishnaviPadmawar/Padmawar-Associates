@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Enquiry dashboard | Padmawar Associates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin.css?v=2">
+  <script src="/i18n.js" defer></script>
+  <script src="/admin.js" defer></script>
+</head>
+<body>
+  <main class="admin-shell">
+    <header class="admin-header">
+      <a class="admin-brand" href="/" aria-label="Padmawar Associates home">
+        <span class="admin-mark" aria-hidden="true">P</span>
+        <span>PADMAWAR <small>ASSOCIATES</small></span>
+      </a>
+      <label class="admin-language-switch">
+        <span class="sr-only">Select language</span>
+        <select id="languageSelector" aria-label="Select language">
+          <option value="en">English</option>
+          <option value="mr">मराठी</option>
+        </select>
+      </label>
+      <a class="back-link" href="/"><span aria-hidden="true">←</span> View website</a>
+    </header>
+
+    <section class="login-panel" id="loginPanel" aria-labelledby="loginTitle">
+      <p class="overline">Private workspace</p>
+      <h1 id="loginTitle">Enquiry dashboard</h1>
+      <p class="panel-description">Sign in to review and manage project enquiries.</p>
+      <form id="loginForm">
+        <label for="adminPassword">Admin password</label>
+        <input id="adminPassword" name="password" type="password" autocomplete="current-password" required>
+        <button class="primary-button" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        <p class="feedback" id="loginFeedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="dashboard" id="dashboard" hidden aria-labelledby="dashboardTitle">
+      <div class="dashboard-heading">
+        <div>
+          <p class="overline">Private workspace</p>
+          <h1 id="dashboardTitle">Project enquiries</h1>
+          <p class="panel-description">Recent enquiries are stored in the site's SQLite database.</p>
+        </div>
+        <div class="dashboard-actions">
+          <button class="secondary-button" id="refreshButton" type="button">Refresh</button>
+          <a class="secondary-button" href="/api/admin/export.csv">Export CSV</a>
+          <button class="secondary-button" id="logoutButton" type="button">Sign out</button>
+        </div>
+      </div>
+      <p class="feedback dashboard-feedback" id="dashboardFeedback" role="status" aria-live="polite"></p>
+      <div class="lead-list" id="leadList" aria-live="polite"></div>
+    </section>
+  </main>
+</body>
+</html>
