@@ -6,6 +6,18 @@ const formStatus = document.getElementById('formStatus');
 const currentYear = document.getElementById('currentYear');
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const heroVideo = document.querySelector('.hero-video');
+const isGitHubPages = window.location.hostname === 'vaishnavipadmawar.github.io';
+
+if (isGitHubPages) {
+  const adminLink = document.querySelector('.footer-bottom a[href="/admin"]');
+  if (adminLink) {
+    adminLink.remove();
+  }
+  window.setSiteText(
+    formStatus,
+    'This static site does not store enquiries. Submitting opens WhatsApp so you can review and send your message.'
+  );
+}
 
 if (heroVideo) {
   const slowHeroVideo = () => {
@@ -120,6 +132,24 @@ contactForm.addEventListener('submit', (event) => {
     formStatus.classList.toggle('is-error', state === 'error');
     formStatus.classList.toggle('is-success', state === 'success');
   };
+
+  if (isGitHubPages) {
+    const message = [
+      'Website enquiry for Padmawar Associates',
+      `Name: ${formData.get('name')}`,
+      `Email: ${formData.get('email')}`,
+      `Project: ${formData.get('message')}`,
+    ].join('\n');
+    const whatsappUrl = `https://wa.me/918484948900?text=${encodeURIComponent(message)}`;
+    const whatsappWindow = window.open(whatsappUrl, '_blank');
+    if (whatsappWindow) {
+      whatsappWindow.opener = null;
+      setFormStatus('WhatsApp opened. Review your enquiry and send it there.', 'success');
+    } else {
+      window.location.assign(whatsappUrl);
+    }
+    return;
+  }
 
   submitButton.disabled = true;
   setFormStatus('Sending your enquiry…', 'pending');

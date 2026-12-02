@@ -47,3 +47,12 @@ Run the backend integration tests with:
 ```powershell
 py -m unittest discover -s tests -v
 ```
+
+## GitHub Pages
+
+The public static site is deployed at
+<https://vaishnavipadmawar.github.io/Padmawar-Associates/>.
+GitHub Pages does not run the Python backend, admin dashboard, or SQLite
+database. On Pages, the contact form opens WhatsApp with the enquiry details
+for the visitor to review and send. The full backend remains available when
+the application is run on a Python host.

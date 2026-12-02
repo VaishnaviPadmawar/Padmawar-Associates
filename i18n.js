@@ -130,6 +130,8 @@
     'What are you dreaming up?': 'तुमच्या मनात काय आहे?',
     'Send project enquiry': 'प्रकल्पाची चौकशी पाठवा',
     'Your enquiry is saved so our team can follow up.': 'तुमची चौकशी नोंदवली आहे. आमची टीम तुमच्याशी संपर्क साधेल.',
+    'This static site does not store enquiries. Submitting opens WhatsApp so you can review and send your message.': 'या स्थिर वेबसाइटवर चौकशी साठवली जात नाही. सबमिट केल्यावर व्हॉट्सॲप उघडेल; तिथे संदेश तपासून पाठवा.',
+    'WhatsApp opened. Review your enquiry and send it there.': 'व्हॉट्सॲप उघडले आहे. तुमची चौकशी तपासून तिथे पाठवा.',
     'Visit our studio': 'आमच्या स्टुडिओला भेट द्या',
     'Get directions': 'मार्ग पाहा',
     'Padmawar Associates home': 'पद्मावार असोसिएट्स मुख्यपृष्ठ',
