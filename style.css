@@ -1639,7 +1639,7 @@ h1 em, .section-title em {
 
   .project-card {
     min-height: 0;
-    aspect-ratio: 1.25;
+    aspect-ratio: 16 / 10;
     grid-row: auto;
   }
 

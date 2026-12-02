@@ -20,7 +20,7 @@
     'Explore our work': 'आमचे काम पाहा',
     'Start a conversation': 'चर्चा सुरू करा',
     'Scroll to discover': 'पुढे पाहण्यासाठी स्क्रोल करा',
-    'DEGLOOR, MAHARASHTRA': 'देगलूर, महाराष्ट्र',
+    'NANDED, MAHARASHTRA': 'नांदेड, महाराष्ट्र',
     'A thoughtful approach': 'विचारपूर्वक दृष्टिकोन',
     'Good design is more than how a place': 'चांगले डिझाइन म्हणजे एखादी जागा कशी',
     'looks.': 'दिसते एवढेच नाही.',
@@ -139,7 +139,7 @@
     'Google Maps location for Padmawar Associates near Biradar Gas Agency, Deglur': 'बिरादार गॅस एजन्सीजवळील पद्मावार असोसिएट्सचे गुगल मॅप्स ठिकाण',
     'Thoughtful spaces. Made for living.': 'विचारपूर्वक जागा. जगण्यासाठी साकारलेल्या.',
     'Back to top': 'पृष्ठाच्या सुरुवातीला',
-    'Architecture & design · Degloor, Maharashtra': 'आर्किटेक्चर आणि डिझाइन · देगलूर, महाराष्ट्र',
+    'Architecture & design · Nanded, Maharashtra': 'आर्किटेक्चर आणि डिझाइन · नांदेड, महाराष्ट्र',
     'WhatsApp us': 'व्हॉट्सॲपवर संपर्क करा',
     'Follow Padmawar Associates on Instagram': 'इन्स्टाग्रामवर पद्मावार असोसिएट्सला फॉलो करा',
     'Follow Padmawar Associates on Facebook': 'फेसबुकवर पद्मावार असोसिएट्सला फॉलो करा',
@@ -261,9 +261,9 @@
     }
     const description = document.querySelector('meta[name="description"]');
     if (description) {
-      const englishDescription = 'Padmawar Associates designs thoughtful homes, interiors and commercial spaces in Degloor, Maharashtra. Explore our work and request a consultation.';
+      const englishDescription = 'Padmawar Associates designs thoughtful homes, interiors and commercial spaces in Nanded, Maharashtra. Explore our work and request a consultation.';
       description.content = language === 'mr'
-        ? 'पद्मावार असोसिएट्स देगलूर, महाराष्ट्र येथे घर, इंटिरिअर आणि व्यावसायिक जागांचे विचारपूर्वक डिझाइन करतात. आमचे काम पाहा आणि सल्ल्यासाठी संपर्क करा.'
+        ? 'पद्मावार असोसिएट्स नांदेड, महाराष्ट्र येथे घर, इंटिरिअर आणि व्यावसायिक जागांचे विचारपूर्वक डिझाइन करतात. आमचे काम पाहा आणि सल्ल्यासाठी संपर्क करा.'
         : englishDescription;
     }
   }
