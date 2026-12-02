@@ -1517,7 +1517,7 @@ h1 em, .section-title em {
 
   .hero {
     min-height: 690px;
-    min-height: min(760px, 100svh);
+    min-height: max(690px, 100svh);
     align-items: center;
     background-position: 57% center;
   }
